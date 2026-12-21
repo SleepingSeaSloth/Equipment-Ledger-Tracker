@@ -29,7 +29,6 @@ void add(Inventory& items, string type, string id, string name, string location,
 
 Inventory load() {
     Inventory items;
-    // Read the older ledger only until the first simplified inventory is saved.
     bool legacy = !filesystem::exists(fileName);
     if (legacy && !filesystem::exists("ledger.txt")) return items;
     ifstream file(legacy ? "ledger.txt" : fileName);

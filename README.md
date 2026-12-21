@@ -2,6 +2,10 @@
 
 Find out which tools are available, who borrowed them, and where to return them.
 
+ What was your motivation? Why did you build this project? I created a equipment ledger because I like keeping track of things such as equipments, tools, and what not. With some help I created a small ledger just to list things going in and out
+What problem does it solve? It solves problems that can occur when not keeping track of equipment, I even recall a funny nurse reel of when they accidentally took a medicine home meaning they have to go back to work before someone marks it missing, that's a part of the reason I'd like to keep things listed, to make sure people put back things where they belong and know who used said equpment last
+What did you learn? It's much more complicated to make this, I needed outside help to create this, looking through references and what I can use and searching up what went wrong did provide some challenges
+
 ![Console output from the demo](console.png)
 
 ## Run
@@ -18,25 +22,7 @@ clang++ -std=c++20 -Wall -Wextra main.cpp EquipmentUnit.cpp -o main
 
 Enter **0** to exit. Changes save automatically in `inventory.txt`. If no inventory exists, BenchLog reads equipment and borrowers from an existing `ledger.txt` without modifying it. Run one copy at a time. Keep borrower data private.
 
-## Demo and tests
 
-On Linux run `sh tests/run.sh`. It uses a temporary directory and fictional data from `tests/demo.txt`. For a walkthrough, add a Desktop mill (M1, Machine, West lab), check it out, show inventory, restart, check it in and show inventory again.
-
-```mermaid
-classDiagram
-    EquipmentUnit <|-- Instrument
-    EquipmentUnit <|-- Machine
-    runtime_error <|-- LedgerException
-    class EquipmentUnit {
-        <<abstract>>
-        -string id
-        -string name
-        -string location
-        -string borrower
-        +type() string*
-        +checkOut(person)
-        +checkIn()
-        +display()
-        +save(out)
-    }
-```
+Credits:
+John Bryan Bendana
+Replit Assistance
